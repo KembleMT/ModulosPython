@@ -1,0 +1,29 @@
+{
+    "fecha_procesamiento": "2026-02-12T21:17:23.568912",
+    "metricas": {
+        "total_personas": 4,
+        "promedio_edad": 28.0
+    },
+    "personas": [
+        {
+            "nombre": "Ana",
+            "edad": 30,
+            "cuidad": "Madrid"
+        },
+        {
+            "nombre": "Luis",
+            "edad": 17,
+            "cuidad": "CDMX"
+        },
+        {
+            "nombre": "Marta",
+            "edad": 25,
+            "cuidad": "Barcelona"
+        },
+        {
+            "nombre": "Pedro",
+            "edad": 40,
+            "cuidad": "CDMX"
+        }
+    ]
+}

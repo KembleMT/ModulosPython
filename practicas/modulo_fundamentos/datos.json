@@ -1,0 +1,6 @@
+[
+  {"nombre": "Ana", "edad": 25, "rol": "admin"},
+  {"nombre": "Luis", "edad": 17, "rol": "user"},
+  {"nombre": "Marta", "edad": 32, "rol": "user"},
+  {"nombre": "Pedro", "edad": "error", "rol": "guest"}
+]
